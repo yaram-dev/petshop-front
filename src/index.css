@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme{
+  --color-roxo: #4E1E93;
+  --color-vermelho: #F05247;
+  --color-areia: #FFF6ED;
+}

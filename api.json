@@ -1,0 +1,83 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Yara",
+      "email": "yara@gmail.com"
+    },
+    {
+      "id": 2,
+      "nome": "Larissa",
+      "email": "larissa@gmail.com"
+    }
+  ],
+  "concorrentes": [
+    {
+      "id": 1,
+      "nome": "Pro Campo",
+      "endereco": "Avenida Washigton Soares",
+      "tipo": "Loja Online"
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Ração para Cães",
+      "precoBase": 150,
+      "precoColetado": 130
+    },
+    {
+      "id": 2,
+      "nome": "Brinquedo para Gatos",
+      "precoBase": 50,
+      "precoColetado": 45,
+      "estoque": 35
+    }
+  ],
+  "missoes": [
+    {
+      "id": 1,
+      "concorrenteId": 1,
+      "observacao": "Aumentar a participação de mercado em 15% nos próximos 12 meses.",
+      "status": "Em andamento",
+      "createdAt": "2024-06-10T09:00:00Z",
+      "updatedAt": "2024-06-12T14:30:00Z",
+      "concorrente": {
+        "id": 1,
+        "nome": "Pro Campo",
+        "endereco": "Avenida Washigton Soares",
+        "tipo": "Loja Online"
+      },
+      "produtos": [
+        {
+          "id": 1,
+          "missaoId": 1,
+          "nome": "Ração para Cães",
+          "precoBase": 150,
+          "precoColetado": 130,
+          "precoPromocional": 120,
+          "status": "Coletado",
+          "observacao": "Preço promocional aplicado durante a Black Friday.",
+          "createdAt": "2024-06-10T09:00:00Z",
+          "updatedAt": "2024-06-12T14:30:00Z",
+          "codigoBarras": "1234567890123",
+          "fotoUrl": ""
+        },
+        {
+          "id": 2,
+          "missaoId": 1,
+          "nome": "Brinquedo para Gatos",
+          "precoBase": 50,
+          "precoColetado": 45,
+          "precoPromocional": 40,
+          "status": "Pendente",
+          "observacao": " ",
+          "createdAt": "2024-06-10T09:00:00Z",
+          "updatedAt": "2024-06-12T14:30:00Z",
+          "codigoBarras": "9876543210987",
+          "fotoUrl": ""
+        }
+      ]
+    }
+  ]
+}
