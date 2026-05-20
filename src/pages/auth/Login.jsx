@@ -6,8 +6,8 @@ const Login = () => {
     const [loading, setLoading] = useState(false);
     async function logar(dados){
         setLoading(true);
-        method: "POST",
         const request = await fetch("https://petshop-back-234l.onrender.com/login", {
+        method: "POST",
             headers: {      
                 "Content-Type": "application/json"
             },
